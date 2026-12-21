@@ -1,0 +1,32 @@
+{
+  "name": "proxima-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for the Proxima (docs.proxima.tools) workflow: wallets & funders, token launch builder, live trading workspace, automations and admin activity feed",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test --test-reporter=spec test/*.test.ts",
+    "check": "npm run typecheck && npm test",
+    "smoke": "tsx scripts/smoke.ts"
+  },
+  "dependencies": {
+    "@solana/spl-token": "^0.4.13",
+    "@solana/web3.js": "^1.98.0",
+    "bs58": "^6.0.0",
+    "dotenv": "^16.4.7",
+    "grammy": "^1.35.0",
+    "tsx": "^4.19.3",
+    "viem": "^2.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "typescript": "^5.8.2"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "ISC"
+}
